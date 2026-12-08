@@ -1,40 +1,69 @@
-# notice_letter.txt
+1. NOTICE PERIOD IN THE LEASE
 
-Alex Morgan  
-27 Towel Avenue, 3rd Floor, Left Door  
-Light City, Ursa Minor Beta  
+According to Article 6.1 of the tenancy agreement, the tenant must give THREE (3) MONTHS' NOTICE to terminate the rental agreement.
 
-**Vogsphere Lettings**  
-Attn: Mr Plurg Jeltzbaum  
-Office 4812-B, Administrative Tower  
-No. 9, Vogsphere  
+The notice must be sent by one of the following methods:
+- Recorded delivery with acknowledgement of receipt.
+- Bailiff's notice.
+- Delivered by hand against a signed receipt.
 
-**Sent by:** Recorded delivery with acknowledgement of receipt  
+The notice period starts when the landlord receives the letter, not when it is sent.
 
-**Subject:** Notice of Termination of Tenancy Agreement – File VG-27-004812  
+2. REDUCED NOTICE PERIOD
 
-**Light City, 7 December 7419**
+- Possible: YES.
 
-Dear Mr Jeltzbaum,
+- Reason(s):
 
-I am writing to formally notify you of my intention to terminate my tenancy agreement for the property located at 27 Towel Avenue, 3rd Floor, Left Door, Light City, Ursa Minor Beta.
+The tenant qualifies for a reduced notice period of ONE (1) MONTH for two reasons:
 
-Under Article 6.1 of my tenancy agreement, I understand that the standard notice period is three months.
+1. The rented property is located in Light City, which is classified as a high-demand rental area.
+2. The tenant's employer, Lumio Company, is relocating its headquarters to Magrathea. The tenant has decided to follow the company, making this a professional relocation.
 
-However, I would like to request a reduced notice period of one month due to a professional transfer connected with my employer's planned relocation of its operations to Magrathea.
+- Article(s) of the Housing Code:
 
-I therefore request that Article 15(I) of French Law No. 89-462 of 6 July 1989, used as a comparative legal reference, be considered in relation to my circumstances. I am prepared to provide supporting documentation confirming the professional relocation.
+Article L-213, 1° and 2°, and its appendix.
 
-Assuming this reduced notice period applies, I request that my tenancy ends on 10 January 7420.
+Article L-213, 1° provides the reduced notice period for accommodation located in a designated high-demand rental area.
 
-I would appreciate your written confirmation of the applicable notice period and the proposed termination date.
+Article L-213, 2° provides the reduced notice period when the tenant relocates because of a professional transfer.
 
-I would also like to arrange a convenient date for the final inspection of the property and the return of the keys.
+The tenant must mention the reason for requesting the reduced notice period in the termination letter.
 
-Thank you for your understanding and cooperation. I look forward to receiving your confirmation.
+Note: The exact wording of the Housing Code article must be copied from the official housing_code.txt resource before submission. That file was not included among the uploaded documents, so no verbatim quotation is invented here.
 
-Yours sincerely,
+3. EARLIEST DEPARTURE
 
-**Alex Morgan**  
-Tenant  
-Galactic ID: UMB-3041-8572-9064
+- Letter sent: Today.
+- Estimated receipt by the landlord: In 2 days.
+- Earliest possible departure: In 1 month and 2 days after sending the letter.
+- Compatible with the move in 5 weeks: YES.
+
+- Explanation:
+
+Under Article L-214 of the Housing Code, the notice period starts when the landlord receives the termination letter, not when the tenant sends it.
+
+If the landlord receives the letter in 2 days, the one-month notice period will end 1 month and 2 days after the letter was sent.
+
+This is compatible with the planned move in 5 weeks because the reduced notice period ends before the planned relocation.
+
+Without the reduced notice period, the tenant would have to give 3 months' notice, which would not be compatible with the planned move.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | The tenant must pay rent exclusively by direct debit. | Article L-220 a |
+| Article 4.2 | A penalty of 10% of the rent is charged for every week of late payment. | Article L-220 b |
+| Article 7.3 | The tenant must obtain home insurance exclusively from VOGON INSURANCE. | Article L-220 d |
+| Article 7.5 | Keeping any pet whatsoever in the property is strictly forbidden. | Article L-220 c |
+
+CONCLUSION
+
+The lease requires three months' notice, but the tenant qualifies for a reduced one-month notice period because Light City is a high-demand rental area and Lumio Company is relocating to Magrathea.
+
+Under Article L-214, the notice period begins when the landlord receives the letter.
+
+With an estimated delivery time of 2 days, the earliest departure is in 1 month and 2 days, which is compatible with the planned move in 5 weeks.
+
+The lease also contains four clauses prohibited by Article L-220 of the Housing Code.
