@@ -1,264 +1,123 @@
-1
-
-Using the photo, and without typing out the list of food by hand, plan dinners for the next 5 days for
-your household: 4 people, including 2 children in document 
-
-2
-# FIVE-DAY FAMILY DINNER PLAN
-## Based on the Refrigerator Photo
-
-**Household:** 4 people (2 adults and 2 children)  
-**Duration:** 5 days  
-**Goal:** Easy, healthy, affordable and family-friendly dinners.
-
----
-
-## Day 1 – Creamy Chicken and Vegetable Rice
-
-**Main ingredients:**
-- Chicken breast (additional ingredient)
-- Rice (additional ingredient)
-- Lettuce
-- Tomatoes
-- Milk
-- Onion and seasoning
-
-**Preparation:**
-1. Cook the rice.
-2. Cut the chicken into small pieces and cook thoroughly.
-3. Add chopped vegetables and mild seasoning.
-4. Add a little milk to make a creamy sauce.
-5. Serve with fresh lettuce and tomato salad.
-
-**Preparation time:** 30–35 minutes.
-
-## Day 2 – Tomato and Creamy Vegetable Pasta
-
-**Main ingredients:**
-- Pasta (additional ingredient)
-- Tomatoes
-- Milk or cooking cream
-- Lettuce
-- Onion and garlic
-
-**Preparation:**
-1. Boil the pasta.
-2. Prepare a sauce using tomatoes, onion and garlic.
-3. Add a little cooking cream or milk.
-4. Mix the sauce with the pasta.
-5. Serve with a fresh green salad.
-
-**Preparation time:** 25 minutes.
-
-## Day 3 – Chicken and Vegetable Wraps
-
-**Main ingredients:**
-- Chicken breast (additional ingredient)
-- Lettuce
-- Tomatoes
-- Cucumber, if available
-- Tortilla wraps (additional ingredient)
-- Yogurt or a suitable dairy sauce
-
-**Preparation:**
-1. Cook the chicken with mild spices.
-2. Chop the lettuce and tomatoes.
-3. Prepare a simple yogurt sauce.
-4. Place the chicken and vegetables inside the wraps.
-5. Serve with fresh fruit.
-
-**Preparation time:** 25–30 minutes.
-
-## Day 4 – Vegetable Omelette and Fresh Salad
-
-**Main ingredients:**
-- Eggs (additional ingredient)
-- Tomatoes
-- Green vegetables
-- Milk
-- Cheese, if available and suitable
-- Bread (additional ingredient)
-
-**Preparation:**
-1. Beat the eggs with a little milk.
-2. Chop the tomatoes and vegetables.
-3. Cook everything together in a pan.
-4. Add a little cheese if desired.
-5. Serve with bread and fresh lettuce.
-
-**Preparation time:** 15–20 minutes.
-
-## Day 5 – Homemade Chicken and Vegetable Soup
-
-**Main ingredients:**
-- Chicken (additional ingredient)
-- Carrots, if available
-- Onion
-- Tomatoes
-- Green vegetables
-- Rice (additional ingredient)
-- Water and seasoning
-
-**Preparation:**
-1. Cook the chicken in water.
-2. Add chopped vegetables.
-3. Add a small amount of rice.
-4. Season lightly and allow everything to cook.
-5. Serve warm with bread and fresh fruit.
-
-**Preparation time:** 35–40 minutes.
-
----
-
-# FAMILY MEAL PLANNING SUMMARY
-
-| Day | Dinner | Preparation time |
-|---|---|---:|
-| 1 | Creamy chicken and rice | 35 min |
-| 2 | Tomato vegetable pasta | 25 min |
-| 3 | Chicken wraps | 30 min |
-| 4 | Vegetable omelette | 20 min |
-| 5 | Chicken vegetable soup | 40 min |
-
-## Healthy Eating for the Children
-
-To make these meals suitable for children aged 6 and 9:
-
-- Use mild spices.
-- Include vegetables in every dinner.
-- Serve suitable portions.
-- Offer fresh fruit after dinner.
-- Encourage the children to drink water.
-- Avoid excessive salt.
-
-## Shopping and Preparation Notes
-
-The refrigerator photo shows fresh leafy vegetables, tomatoes, fruit and dairy products.
-
-Some ingredients required for the five dinners, such as chicken, rice, pasta, eggs and wraps, are not clearly visible in the photograph and may need to be purchased.
-
-Check the quantity and freshness of the available ingredients before cooking.
-
-## Conclusion
-
-This five-day dinner plan makes good use of the food visible in the refrigerator while adding a few basic ingredients.
-
-It provides variety for the whole family, saves preparation time and helps reduce unnecessary food waste.
-
-**A practical and balanced dinner plan for four family members!**
-
-
-3
-
-طب بدنا نعدل استخدم اكبر قدر من المكونات وما يستغرق الطبق اكثر من 30 دقيقة وصيديقتي رح تكون موجودة في اليوم الثالث وما تنسى انه معها حساسية من المكسرات وحتى لو احتجنا نشتري اشي من لسوبر ماركت لظبق معين بشرط انه السعر ككل ما يتجاوز ال 60يورو  ومرة اخيرة انه بيوم الثالث رح نكون 5 اشخاص بالاجليزية  in document   وبدي يكون شكل النتيجة على شكل جدول  عنوانه FOOD SPOTTED IN THE FRIDGE  وعدد الخانات هي 5  على الشكل التالي وبالترتيب Day و  و Fridge items used  وPreparation time  و  في الاسفل (SHOPPING LIST) Aisle:  جدول اخر يتكون خانتين الاول هي  الثانية هي Estimated price ([local currency]) والختام اخر اشي Item [aisle  Total: ... [local currency] التزم بكل اشي حكيته
-name] People Dish
-
-4
-
 # FOOD SPOTTED IN THE FRIDGE
-## 5-Day Family Dinner Plan
 
-**Household:** 4 people (2 adults and 2 children)  
-**Day 3:** 5 people (including a guest with a nut allergy)  
-**Budget limit:** €60 maximum  
-**Local currency:** Jordanian Dinar (JOD)  
-**Maximum preparation time:** 30 minutes per meal
+Based on the refrigerator photograph, the following food items are visible:
 
-### Dinner Plan
+- Fresh lettuce and leafy vegetables.
+- Tomatoes and assorted vegetables.
+- Apples and other assorted fresh fruit.
+- Citrus fruits.
+- Milk and dairy bottles.
+- Yogurt and other dairy products.
+- Jars and condiment containers.
+- Other packaged food containers.
 
-| Day | People | Dish | Fridge items used | Preparation time |
-|---|---:|---|---|---:|
-| Day 1 | 4 | Chicken and Fresh Vegetable Wraps | Lettuce, tomatoes, yogurt and fresh fruit | 20 min |
-| Day 2 | 4 | Creamy Tomato and Cheese Pasta | Tomatoes, milk, cheese and lettuce | 25 min |
-| Day 3 | 5 | Nut-Free Chicken and Vegetable Rice Bowls | Tomatoes, lettuce, yogurt and assorted fresh vegetables | 30 min |
-| Day 4 | 4 | Vegetable and Cheese Omelette with Toast | Tomatoes, milk, cheese, lettuce and fresh fruit | 20 min |
-| Day 5 | 4 | Chicken and Vegetable Fried Rice | Leftover chicken, tomatoes, fresh vegetables and yogurt | 25 min |
+**My family's food preferences:** We enjoy simple homemade meals, especially chicken, pasta, rice, vegetables, and fresh fruit. The children prefer mild seasoning and familiar dishes.
 
-### Meal Preparation Details
+# DINNERS FOR THE NEXT 5 DAYS
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|---|---|---:|---|---|
+| Day 1 | Chicken and Fresh Vegetable Wraps | 4 | Lettuce, tomatoes, vegetables and yogurt | 25 minutes |
+| Day 2 | Creamy Tomato and Cheese Pasta | 4 | Tomatoes, milk, cheese and lettuce | 25 minutes |
+| Day 3 | Nut-Free Chicken and Vegetable Rice Bowls | 5 | Lettuce, tomatoes, vegetables and yogurt | 30 minutes |
+| Day 4 | Vegetable and Cheese Omelette with Fresh Fruit | 4 | Tomatoes, milk, cheese and fruit | 20 minutes |
+| Day 5 | Chicken and Vegetable Fried Rice | 4 | Remaining vegetables, tomatoes and fresh produce | 25 minutes |
+
+## MEAL PREPARATION
 
 **Day 1 – Chicken and Fresh Vegetable Wraps**
 
-Cook chicken strips in a pan, prepare the lettuce and tomatoes, and make a simple yogurt sauce. Fill the tortilla wraps and serve with fresh fruit.
+Cook chicken strips in a pan with mild seasoning. Prepare lettuce and tomatoes, then add yogurt sauce. Fill the wraps and serve with fresh fruit.
 
 **Day 2 – Creamy Tomato and Cheese Pasta**
 
-Boil pasta, cook chopped tomatoes with seasoning, add milk and cheese to make a creamy sauce, and serve with lettuce salad.
+Boil pasta. Prepare a sauce using tomatoes, milk and cheese. Mix the sauce with the pasta and serve with fresh lettuce.
 
 **Day 3 – Nut-Free Chicken and Vegetable Rice Bowls**
 
-Prepare rice and cook chicken with chopped vegetables. Serve in individual bowls with fresh lettuce, tomatoes and yogurt dressing.
+Cook rice and chicken with chopped vegetables. Serve in individual bowls with lettuce, tomatoes and plain yogurt dressing.
 
-This meal is suitable for five people, including the visiting friend, provided all ingredients are verified nut-free.
+Prepare enough for five people. Check every ingredient and its packaging for nuts and possible cross-contamination.
 
-**Day 4 – Vegetable and Cheese Omelette with Toast**
+**Day 4 – Vegetable and Cheese Omelette**
 
-Beat eggs with a little milk, add chopped tomatoes and cheese, and cook in a pan. Serve with toast and fresh fruit.
+Beat eggs with milk, add chopped tomatoes and cheese, and cook in a pan. Serve with fresh fruit.
 
 **Day 5 – Chicken and Vegetable Fried Rice**
 
-Use leftover cooked chicken, rice and chopped vegetables. Stir-fry everything together and serve with a little yogurt on the side.
+Use leftover cooked chicken, rice and vegetables. Stir-fry everything together and serve warm.
 
 ---
 
 # SHOPPING LIST
 
-**Shopping budget: Maximum €60 = approximately 46.18 JOD**
+### Aisle: Meat and Poultry
 
-The following ingredients are estimated supermarket purchases. Prices may vary by shop and brand.
-
-| Item [Aisle name] | Estimated price (JOD) |
+| Item | Estimated price (€) |
 |---|---:|
-| Chicken breast – Meat & Poultry | 12.00 |
-| Tortilla wraps – Bakery | 2.00 |
-| Pasta – Dry Foods | 1.20 |
-| Rice – Dry Foods | 1.50 |
-| Eggs (12) – Dairy & Eggs | 1.80 |
-| Cheese – Dairy | 3.50 |
-| Yogurt – Dairy | 1.00 |
-| Bell peppers – Fresh Vegetables | 1.50 |
-| Cucumbers – Fresh Vegetables | 0.80 |
-| Onions – Fresh Vegetables | 0.60 |
-| Garlic – Fresh Vegetables | 0.30 |
-| Bread – Bakery | 0.80 |
-| Cooking cream – Dairy | 1.20 |
-| **Total** | **28.20 JOD** |
+| Chicken breast (approximately 1.5 kg) | €12.00 |
 
-## Budget Summary
+### Aisle: Bakery
+
+| Item | Estimated price (€) |
+|---|---:|
+| Tortilla wraps | €2.00 |
+| Bread | €1.50 |
+
+### Aisle: Dry Foods
+
+| Item | Estimated price (€) |
+|---|---:|
+| Pasta | €1.50 |
+| Rice | €2.00 |
+
+### Aisle: Dairy and Eggs
+
+| Item | Estimated price (€) |
+|---|---:|
+| Eggs (12) | €3.00 |
+| Cheese | €3.50 |
+| Plain yogurt | €1.50 |
+| Cooking cream | €2.00 |
+
+### Aisle: Fresh Vegetables
+
+| Item | Estimated price (€) |
+|---|---:|
+| Bell peppers | €2.00 |
+| Cucumbers | €1.00 |
+| Onions | €1.00 |
+| Garlic | €0.50 |
+
+---
+
+### TOTAL SHOPPING COST
 
 | Description | Amount |
 |---|---:|
-| Maximum budget (€60 converted) | 46.18 JOD |
-| Estimated shopping cost | 28.20 JOD |
-| Remaining budget | 17.98 JOD |
+| Estimated shopping total | €33.50 |
+| Maximum available budget | €60.00 |
+| Remaining budget | €26.50 |
 
-**Total: 28.20 JOD (approximately €36.64)**
+**Total: €33.50**
 
-The estimated shopping cost is comfortably below the €60 budget.
+## IMPORTANT FOOD ALLERGY PRECAUTIONS
 
-## Important Allergy Precautions – Day 3
+Sam has a nut allergy, so the Day 3 meal requires special attention.
 
-Because our guest has a nut allergy:
+- Check all ingredient labels for nuts and nut traces.
+- Avoid pesto, nut oils, and sauces containing nuts.
+- Check bread, wraps, seasonings, and packaged products.
+- Use clean cooking equipment and utensils.
+- Prevent cross-contamination.
+- Confirm the specific allergy requirements with Sam before preparing the meal.
 
-- Check every product label for nuts and nut traces.
-- Avoid nut oils, pesto and sauces containing nuts.
-- Check tortilla wraps, cheese, yogurt and seasonings for allergy warnings.
-- Use thoroughly cleaned cooking equipment and utensils.
-- Prevent cross-contamination during preparation.
-- Confirm the guest's specific allergy requirements before serving.
+## CONCLUSION
 
-## Final Notes
+This five-day meal plan uses a variety of ingredients visible in the refrigerator and limits additional supermarket purchases.
 
-This plan uses the largest practical selection of visible refrigerator ingredients, including lettuce, tomatoes, milk, yogurt and fresh fruit.
+All dinners take no more than 30 minutes to prepare. Day 3 includes enough food for five people and takes Sam's nut allergy into account.
 
-It also reuses chicken and vegetables across different meals to reduce food waste and shopping costs.
+The estimated shopping cost is €33.50, which is below the €60 budget.
 
-All five dinners take no more than 30 minutes to prepare, and Day 3 provides enough food for five people.
-
-**FINAL RESULT: Five family dinners, one nut-allergy-safe guest meal, and a shopping budget below €60.**
-
-
-5 
-
-الغريب انه فهم ورتب مثل ما بدي مو  مثل قبل وايضا تعامل بكل صدق لما استلم الصورة ومشى خطوة خطوة
-
-
+**Remaining budget: €26.50.**
