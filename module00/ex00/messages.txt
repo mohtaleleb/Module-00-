@@ -1,0 +1,77 @@
+
+### MESSAGE 1
+
+- **Tool used:** 
+
+ChatGPT
+
+- **Original prompt:**
+Write me an email for my boss.
+
+- **Result:**
+The AI produced a general professional email with a greeting, a short work update, and a polite closing. However, it did not include any information about my company, my responsibilities, or the project I am managing.
+
+- **Improved prompt:**
+I am a Project Manager at Lumio Company, a company with 40 employees that manufactures lamps and light fittings. My manager is Marek. The company is planning to move its headquarters from Light City on Ursa Minor Beta to Magrathea in five weeks.
+
+I am responsible for launching the AUBE range of lamps for Bazar Betelgeuse, a client with 35 shops. The project must be completed within six weeks.
+
+My colleagues are Sofia (designer), Thomas (production), Aiko (logistics), and Léo (marketing).
+
+Write a professional email to Marek asking how we should organize the company relocation while completing the Bazar Betelgeuse project on time. Include a clear six-week project plan, coordination between employees, relocation preparations, deadlines, and the support or decisions required from management.
+
+- **Result:**
+The AI prepared a professional email to Marek explaining the relocation and the AUBE project. It included a six-week schedule covering planning, design, manufacturing, logistics, installation, and final inspection. It also explained how the employees could coordinate their tasks while the company prepares to move to Magrathea.
+
+- **What made the difference:**
+Providing the company details, project deadline, employee names, relocation plans, and a clear objective allowed the AI to produce a realistic and useful business email.
+
+---
+
+### MESSAGE 2
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:**
+Dinner idea.
+
+- **Result:**
+The AI suggested a chicken shawarma rice bowl with salad and garlic sauce. It was a simple dinner suggestion, but it did not consider my family size, children's preferences, available food, budget, or allergies.
+
+- **Improved prompt:**
+I need a dinner idea for my household of four people: two adults and two children aged 6 and 9. My friend Sam is visiting in three days for dinner, so there will be five people that evening. Sam has a nut allergy.
+
+Suggest quick, family-friendly dinners using as many ingredients as possible from my refrigerator photo. Each meal must take no more than 30 minutes to prepare. If additional ingredients are needed, create a shopping list with estimated prices. The total additional shopping cost must not exceed €60.
+
+Make sure the third day's dinner is completely suitable for someone with a nut allergy. Consider my children's preferences by suggesting simple meals with mild seasoning.
+
+- **Result:**
+The AI prepared a five-day family dinner plan, including chicken wraps, creamy tomato pasta, nut-free chicken and vegetable rice bowls, vegetable omelettes, and chicken fried rice. It also provided a shopping list with estimated prices below the €60 budget and included allergy precautions for Sam.
+
+- **What made the difference:**
+Adding the family size, refrigerator photo, preparation-time limit, budget, children's needs, and Sam's nut allergy made the meal plan much more practical and relevant.
+
+---
+
+### MESSAGE 3
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:**
+Explain pensions.
+
+- **Result:**
+The AI provided a general explanation of pensions, including government pensions, workplace pensions, private pensions, and their importance for retirement. However, the explanation was not specifically designed for a child.
+
+- **Improved prompt:**
+My 9-year-old child is asking why their grandmother has stopped working.
+
+Explain what a pension is in very simple English that a 9-year-old can understand. Use an easy example involving their grandmother, explain why people retire, where pension money comes from, and how it helps older people pay for everyday needs.
+
+Use short sentences, familiar examples, and a friendly tone. Avoid complicated financial terminology.
+
+- **Result:**
+The AI explained pensions using a simple story about a grandmother who worked for many years and then retired. It explained that a pension is regular money that helps people pay for food, clothes, housing, and other everyday needs after they stop working.
+
+- **What made the difference:**
+Explaining the child's age, the reason for the question, and the required language level helped the AI create a simple and understandable explanation.
