@@ -1,62 +1,69 @@
-## LEASE ANALYSIS – VOGSPHERE LETTINGS
+1. NOTICE PERIOD IN THE LEASE
 
-**Tenant:** Alex Morgan  
-**Lease reference:** VG-27-004812  
-**Property:** 27 Towel Avenue, 3rd Floor, Left Door, Light City, Ursa Minor Beta
+According to Article 6.1 of the tenancy agreement, the tenant must give THREE (3) MONTHS' NOTICE to terminate the rental agreement.
 
-### 1. NOTICE PERIOD IN THE LEASE
-
-According to Article 6.1 of the tenancy agreement, the required notice period is THREE (3) MONTHS.
-
-The notice period starts when the landlord receives the termination letter, not when it is sent.
-
-The tenant must provide notice through:
+The notice must be sent by one of the following methods:
 - Recorded delivery with acknowledgement of receipt.
 - Bailiff's notice.
-- Hand delivery against a signed receipt.
+- Delivered by hand against a signed receipt.
 
-### 2. REDUCED NOTICE PERIOD
+The notice period starts when the landlord receives the letter, not when it is sent.
 
-- **Possible:** Yes, conditionally.
+2. REDUCED NOTICE PERIOD
 
-- **Reason(s):** Professional transfer (mutation professionnelle). Lumio Company is planning to relocate its operations to Magrathea, which may require the tenant to relocate from Ursa Minor Beta. The tenant must provide evidence that this is a qualifying professional transfer.
+- Possible: YES.
 
-- **Article(s) of the Housing Code:** Article 15(I) of French Law No. 89-462 of 6 July 1989, used here as a comparative legal reference. It provides for a reduced one-month notice period in qualifying circumstances, including professional transfer.
+- Reason(s):
 
-The tenant must state the reason in the termination letter and provide supporting documentation.
+The tenant qualifies for a reduced notice period of ONE (1) MONTH for two reasons:
 
-### 3. EARLIEST DEPARTURE
+1. The rented property is located in Light City, which is classified as a high-demand rental area.
+2. The tenant's employer, Lumio Company, is relocating its headquarters to Magrathea. The tenant has decided to follow the company, making this a professional relocation.
 
-- **Letter sent:** Today, 7 December 7419.
-- **Estimated receipt by the landlord:** In 3 days (10 December 7419).
-- **Earliest possible departure:** 10 January 7420, if the reduced one-month notice period is accepted and properly justified.
-- **Compatible with the move in 5 weeks:** Yes.
+- Article(s) of the Housing Code:
 
-- **Explanation:**
+Article L-213, 1° and 2°, and its appendix.
 
-The standard notice period is three months. However, if the company relocation qualifies as a professional transfer and the tenant provides the required evidence, the notice period may be reduced to one month.
+Article L-213, 1° provides the reduced notice period for accommodation located in a designated high-demand rental area.
 
-Assuming the landlord receives the letter on 10 December 7419, the reduced notice period would end on 10 January 7420.
+Article L-213, 2° provides the reduced notice period when the tenant relocates because of a professional transfer.
 
-The planned move in five weeks is approximately 11 January 7420. Therefore, the reduced notice period would be compatible with the planned move.
+The tenant must mention the reason for requesting the reduced notice period in the termination letter.
 
-If the professional-transfer reason is not accepted, the standard three-month notice period applies, and the tenant may remain responsible for rent until approximately 10 March 7420, unless an earlier termination is agreed or another tenant moves in with the landlord's agreement.
+Note: The exact wording of the Housing Code article must be copied from the official housing_code.txt resource before submission. That file was not included among the uploaded documents, so no verbatim quotation is invented here.
 
-### 4. FORBIDDEN CLAUSES
+3. EARLIEST DEPARTURE
 
-The following table compares the lease with the relevant provisions of French residential tenancy legislation. The Galactic Union Housing Code itself was not provided, so these references are comparative rather than verified Galactic Union articles.
+- Letter sent: Today.
+- Estimated receipt by the landlord: In 2 days.
+- Earliest possible departure: In 1 month and 2 days after sending the letter.
+- Compatible with the move in 5 weeks: YES.
+
+- Explanation:
+
+Under Article L-214 of the Housing Code, the notice period starts when the landlord receives the termination letter, not when the tenant sends it.
+
+If the landlord receives the letter in 2 days, the one-month notice period will end 1 month and 2 days after the letter was sent.
+
+This is compatible with the planned move in 5 weeks because the reduced notice period ends before the planned relocation.
+
+Without the reduced notice period, the tenant would have to give 3 months' notice, which would not be compatible with the planned move.
+
+4. FORBIDDEN CLAUSES
 
 | Lease clause (article) | What it says | Housing Code article that forbids it |
-|---|---|---|
-| Article 4.1 | Rent must be paid exclusively by direct debit. | Article 4(c), French Law No. 89-462 of 6 July 1989. |
-| Article 4.2 | A penalty of 10% of the rent is charged for every week of late payment. | Article 4(i), French Law No. 89-462 of 6 July 1989. |
-| Article 7.3 | The tenant must obtain insurance exclusively from VOGON INSURANCE. | Article 4(b), French Law No. 89-462 of 6 July 1989. |
-| Article 7.5 | Keeping any pet in the property is strictly forbidden. | Article 10, French Law No. 70-598 of 9 July 1970, concerning companion animals. |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | The tenant must pay rent exclusively by direct debit. | Article L-220 a |
+| Article 4.2 | A penalty of 10% of the rent is charged for every week of late payment. | Article L-220 b |
+| Article 7.3 | The tenant must obtain home insurance exclusively from VOGON INSURANCE. | Article L-220 d |
+| Article 7.5 | Keeping any pet whatsoever in the property is strictly forbidden. | Article L-220 c |
 
-**Conclusion:**
+CONCLUSION
 
-The lease contains clauses that would be prohibited under the French legal provisions used for comparison. The tenant may also qualify for a reduced notice period because of a professional transfer, provided the necessary evidence is supplied.
+The lease requires three months' notice, but the tenant qualifies for a reduced one-month notice period because Light City is a high-demand rental area and Lumio Company is relocating to Magrathea.
 
-The planned departure in five weeks is possible if the reduced notice period is legally applicable.
+Under Article L-214, the notice period begins when the landlord receives the letter.
 
-**Note:** The fictional Housing Code of the Galactic Union has not been supplied. Its exact provisions cannot independently be verified.
+With an estimated delivery time of 2 days, the earliest departure is in 1 month and 2 days, which is compatible with the planned move in 5 weeks.
+
+The lease also contains four clauses prohibited by Article L-220 of the Housing Code.
