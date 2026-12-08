@@ -1,123 +1,84 @@
-# FOOD SPOTTED IN THE FRIDGE
+FOOD SPOTTED IN THE FRIDGE
 
-Based on the refrigerator photograph, the following food items are visible:
+- Eggs
+- Fresh strawberries
+- Lettuce and leafy vegetables
+- Tomatoes and cherry tomatoes
+- Shredded carrots
+- Whole carrots
+- Red and green bell peppers
+- Grapes
+- Pineapple pieces
+- Apples and oranges
+- Skyr yogurt
+- Milk
+- Almond milk
+- Cream cheese
+- Cheese
+- Packaged ham and cold cuts
+- Prepared salads
+- Mustard
+- Ketchup
+- Mayonnaise
+- Pickles
 
-- Fresh lettuce and leafy vegetables.
-- Tomatoes and assorted vegetables.
-- Apples and other assorted fresh fruit.
-- Citrus fruits.
-- Milk and dairy bottles.
-- Yogurt and other dairy products.
-- Jars and condiment containers.
-- Other packaged food containers.
-
-**My family's food preferences:** We enjoy simple homemade meals, especially chicken, pasta, rice, vegetables, and fresh fruit. The children prefer mild seasoning and familiar dishes.
-
-# DINNERS FOR THE NEXT 5 DAYS
+DINNERS FOR THE NEXT 5 DAYS
 
 | Day | Dish | People | Fridge items used | Preparation time |
-|---|---|---:|---|---|
-| Day 1 | Chicken and Fresh Vegetable Wraps | 4 | Lettuce, tomatoes, vegetables and yogurt | 25 minutes |
-| Day 2 | Creamy Tomato and Cheese Pasta | 4 | Tomatoes, milk, cheese and lettuce | 25 minutes |
-| Day 3 | Nut-Free Chicken and Vegetable Rice Bowls | 5 | Lettuce, tomatoes, vegetables and yogurt | 30 minutes |
-| Day 4 | Vegetable and Cheese Omelette with Fresh Fruit | 4 | Tomatoes, milk, cheese and fruit | 20 minutes |
-| Day 5 | Chicken and Vegetable Fried Rice | 4 | Remaining vegetables, tomatoes and fresh produce | 25 minutes |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Ham, Cheese and Vegetable Omelette with Salad | 4 | Eggs, ham, cheese, tomatoes, lettuce and carrots | 20 minutes |
+| Day 2 | Creamy Tomato and Cheese Pasta | 4 | Tomatoes, cherry tomatoes, milk, cream cheese and lettuce | 25 minutes |
+| Day 3 | Nut-Free Vegetable and Cheese Pizzas | 5 | Tomatoes, peppers, cheese, lettuce and carrots | 30 minutes |
+| Day 4 | Cheesy Potatoes with Ham and Fresh Salad | 4 | Cheese, ham, lettuce, tomatoes, carrots and yogurt | 30 minutes |
+| Day 5 | Vegetable and Chickpea Couscous Bowls | 4 | Carrots, peppers, tomatoes, lettuce and yogurt | 20 minutes |
 
-## MEAL PREPARATION
+SHOPPING LIST
 
-**Day 1 – Chicken and Fresh Vegetable Wraps**
-
-Cook chicken strips in a pan with mild seasoning. Prepare lettuce and tomatoes, then add yogurt sauce. Fill the wraps and serve with fresh fruit.
-
-**Day 2 – Creamy Tomato and Cheese Pasta**
-
-Boil pasta. Prepare a sauce using tomatoes, milk and cheese. Mix the sauce with the pasta and serve with fresh lettuce.
-
-**Day 3 – Nut-Free Chicken and Vegetable Rice Bowls**
-
-Cook rice and chicken with chopped vegetables. Serve in individual bowls with lettuce, tomatoes and plain yogurt dressing.
-
-Prepare enough for five people. Check every ingredient and its packaging for nuts and possible cross-contamination.
-
-**Day 4 – Vegetable and Cheese Omelette**
-
-Beat eggs with milk, add chopped tomatoes and cheese, and cook in a pan. Serve with fresh fruit.
-
-**Day 5 – Chicken and Vegetable Fried Rice**
-
-Use leftover cooked chicken, rice and vegetables. Stir-fry everything together and serve warm.
-
----
-
-# SHOPPING LIST
-
-### Aisle: Meat and Poultry
+Aisle: Dry Food Aisle
 
 | Item | Estimated price (€) |
-|---|---:|
-| Chicken breast (approximately 1.5 kg) | €12.00 |
-
-### Aisle: Bakery
-
-| Item | Estimated price (€) |
-|---|---:|
-| Tortilla wraps | €2.00 |
-| Bread | €1.50 |
-
-### Aisle: Dry Foods
-
-| Item | Estimated price (€) |
-|---|---:|
+|------|------------------------------------|
 | Pasta | €1.50 |
-| Rice | €2.00 |
+| Couscous | €2.00 |
 
-### Aisle: Dairy and Eggs
-
-| Item | Estimated price (€) |
-|---|---:|
-| Eggs (12) | €3.00 |
-| Cheese | €3.50 |
-| Plain yogurt | €1.50 |
-| Cooking cream | €2.00 |
-
-### Aisle: Fresh Vegetables
+Aisle: Bakery
 
 | Item | Estimated price (€) |
-|---|---:|
-| Bell peppers | €2.00 |
-| Cucumbers | €1.00 |
-| Onions | €1.00 |
-| Garlic | €0.50 |
+|------|------------------------------------|
+| Ready-made pizza bases (2 packs) | €4.00 |
+| Bread | €2.00 |
 
----
+Aisle: Fresh Produce
 
-### TOTAL SHOPPING COST
+| Item | Estimated price (€) |
+|------|------------------------------------|
+| Potatoes (2 kg) | €3.00 |
 
-| Description | Amount |
-|---|---:|
-| Estimated shopping total | €33.50 |
-| Maximum available budget | €60.00 |
-| Remaining budget | €26.50 |
+Aisle: Canned Food
 
-**Total: €33.50**
+| Item | Estimated price (€) |
+|------|------------------------------------|
+| Tomato passata | €1.50 |
+| Canned chickpeas (2 cans) | €2.00 |
 
-## IMPORTANT FOOD ALLERGY PRECAUTIONS
+Total: €16.00
 
-Sam has a nut allergy, so the Day 3 meal requires special attention.
+Maximum budget: €60.00
 
-- Check all ingredient labels for nuts and nut traces.
-- Avoid pesto, nut oils, and sauces containing nuts.
-- Check bread, wraps, seasonings, and packaged products.
-- Use clean cooking equipment and utensils.
-- Prevent cross-contamination.
-- Confirm the specific allergy requirements with Sam before preparing the meal.
+Remaining budget: €44.00
 
-## CONCLUSION
+IMPORTANT NOTES
 
-This five-day meal plan uses a variety of ingredients visible in the refrigerator and limits additional supermarket purchases.
+Day 3 is planned for five people, including a colleague with a nut allergy.
 
-All dinners take no more than 30 minutes to prepare. Day 3 includes enough food for five people and takes Sam's nut allergy into account.
+- Check all ingredient labels for nuts and traces of nuts.
+- Check pizza bases, tomato passata and cheese for allergy warnings.
+- Do not use almond milk or nut-based ingredients.
+- Use clean cooking utensils and surfaces to prevent cross-contamination.
+- Confirm the colleague's specific allergy requirements before preparing the meal.
 
-The estimated shopping cost is €33.50, which is below the €60 budget.
+The meals are suitable for a family with two children aged 6 and 9. They use mild seasoning and familiar ingredients.
 
-**Remaining budget: €26.50.**
+All dinners take a maximum of 30 minutes to prepare.
+
+The plan uses as many ingredients as possible from the refrigerator while keeping additional shopping costs below €60.
