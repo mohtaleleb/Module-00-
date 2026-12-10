@@ -1,0 +1,17 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send the matt brass 3D renders of the 3 AUBE lamps to Helena. | Sofia Reyes | Within 3 days |
+| Prepare the 3 matt brass prototypes. | Thomas Petit | Within 10 days |
+| Confirm the exact number of glass globes required (1,500 or 1,800) to Aiko to secure the transport booking. | You (Project Manager) | Within 4 days |
+| Confirm the firm launch quantity to Helena and explain the possibility of a separate delivery of 300 additional lamps after launch. | You (Project Manager) | Within the next few days |
+| Arrange and hold a call with Helena to address her concerns about the finish, delivery delay and final quantity. | You (Project Manager) | Within the next few days |
+| Confirm when the updated packaging files are needed and whether Helena must approve them before printing. | You (Project Manager) | As soon as possible, before packaging files are finalised |
+| Update the AUBE packaging with Bazar Betelgeuse's new logo, following the new brand guidelines. | Sofia Reyes | After receiving the required deadline and approval instructions |
+| Confirm the packaging artwork deadline and coordinate the approval and printing schedule with the relevant teams. | You (Project Manager) | Before printing |
+| Prepare a short AUBE project status update covering progress, risks and recommendations for the management committee. | You (Project Manager) | Within 2 days, before 9:00 a.m. |
+| Confirm with Santraginus Glass the arrangements for the 300 additional globes if the client accepts a separate post-launch delivery. | You (Project Manager) | Before confirming the additional order |
+| Coordinate production and delivery of the additional 300 lamps if approved by the client. | Thomas Petit | One week after launch |
+| Monitor the delivery of the first 1,500 glass globes from Santraginus Glass. | Aiko Nguyen | In 23 days |
+| Coordinate the assembly of the lamps after the first globe delivery. | Thomas Petit | 2 weeks after the first globe delivery |
+| Coordinate transport of the finished AUBE lamps to Bazar Betelgeuse warehouses. | Aiko Nguyen | 3 days after assembly |
+| Keep the launch on schedule for all 35 Bazar Betelgeuse shops. | You (Project Manager) | In 45 days |
